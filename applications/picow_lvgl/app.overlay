@@ -10,6 +10,7 @@
         reset-gpios = <&gpio0 26 GPIO_ACTIVE_LOW>;
         dc-gpios = <&gpio0 27 GPIO_ACTIVE_HIGH>; // Note: Changed polarity to HIGH
         spi-dev = <&spi0>;
+        write-only;
         #address-cells = <1>;
         #size-cells = <0>;
 
